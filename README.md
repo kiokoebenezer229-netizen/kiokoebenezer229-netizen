@@ -41,6 +41,24 @@ Current Learning Goals
 
 I welcome opportunities to learn, collaborate and contribute to meaningful projects.
 
+🌟 Featured Project
+
+PureAura Beauty – Business Website Development
+
+A practical website development project completed in collaboration with the PureAura Beauty business owner.
+
+My contributions:
+
+- Website development using HTML, CSS and JavaScript.
+- Product catalogue and shopping cart implementation.
+- WhatsApp ordering integration.
+- Payment and delivery information setup.
+- Website deployment using GitHub Pages.
+
+🔗 "View Live Website" (https://pureaura-beauty.github.io/Pureaura-beauty/)
+
+🔗 "Explore Project Repository" (https://github.com/pureaura-beauty/Pureaura-beauty)
+
 <!--
 **kiokoebenezer229-netizen/kiokoebenezer229-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
