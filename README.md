@@ -27,6 +27,8 @@ Contributed to the development and digital setup of a beauty business website.
 - Website deployment using GitHub Pages.
 
 "View Live Website" (https://pureaura-beauty.github.io/Pureaura-beauty/)
+Project repository: PureAura Beauty on GitHub
+Live website: Visit PureAura Beauty
 
 Current Learning Goals
 
